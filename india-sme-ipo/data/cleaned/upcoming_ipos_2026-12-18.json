@@ -1,0 +1,1159 @@
+{
+ "snapshot_date": "2026-12-18",
+ "source": "chittorgarh.com public IPO pages (plain HTTP GET)",
+ "records": [
+  {
+   "company": "Sillverton Industries",
+   "status_on_snapshot": "open",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-16",
+   "close_date": "2026-12-18",
+   "listing_date": null,
+   "price_band": "\u20b968 to \u20b972",
+   "lot_size": "208 Shares",
+   "issue_size_cr": 425.0,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Pantomath Capital Advisors Pvt.Ltd.",
+   "promoters": "Akshay Jain, Rajeev Jain, Rajesh Jain, Monica Jain and Sanjeev Jain.",
+   "incorporated": "1995-05-15",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Sep 2026",
+     "fy": null,
+     "total_assets_cr": 1270.9,
+     "revenue_cr": 646.36,
+     "pat_cr": 75.54,
+     "ebitda_cr": 130.58,
+     "net_worth_cr": 612.6,
+     "total_debt_cr": 437.55
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 1227.0,
+     "revenue_cr": 1048.4,
+     "pat_cr": 101.57,
+     "ebitda_cr": 167.15,
+     "net_worth_cr": 536.91,
+     "total_debt_cr": 500.7
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 786.08,
+     "revenue_cr": 1008.27,
+     "pat_cr": 103.81,
+     "ebitda_cr": 158.23,
+     "net_worth_cr": 435.05,
+     "total_debt_cr": 204.82
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 642.42,
+     "revenue_cr": 890.09,
+     "pat_cr": 88.62,
+     "ebitda_cr": 120.05,
+     "net_worth_cr": 331.37,
+     "total_debt_cr": 186.21
+    }
+   ],
+   "kpis": {
+    "ROE": "18.92%",
+    "ROCE": "15.28%",
+    "Debt/Equity": "0.93",
+    "RoNW": "18.92%",
+    "PAT Margin": "9.80%",
+    "EBITDA Margin": "16.13%",
+    "NAV": "21.87",
+    "P/B (x)": "3.29"
+   },
+   "objects": [
+    "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - Captive Power Plant",
+    "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - CBG Plant",
+    "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter capacity",
+    "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - construction of in-house warehouses",
+    "Repayment and/or prepayment, in part or full, of certain borrowings availed by Company",
+    "General corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Appl Containers",
+   "status_on_snapshot": "open",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "listing_date": null,
+   "price_band": "\u20b9774 to \u20b9819",
+   "lot_size": "18 Shares",
+   "issue_size_cr": 306.72,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Cumulative Capital Pvt.Ltd.",
+   "promoters": "Hasmukhbhai Meghjibhai Viradiya, Vallabhbhai Meghjibhai Viradiya, Vaibhav Vallabhbhai Viradiya, Manishaben Viradiya, Saritaben Viradiya, Ektaben Vaibhavbhai Viradiya, Tejasbhai Vallabhbhai Viradiya and Tirthraj Hasmukhbhai Viradiya.",
+   "incorporated": null,
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 153.88,
+     "revenue_cr": 28.94,
+     "pat_cr": 3.33,
+     "ebitda_cr": 4.26,
+     "net_worth_cr": 96.7,
+     "total_debt_cr": 22.07
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 134.85,
+     "revenue_cr": 121.23,
+     "pat_cr": 15.74,
+     "ebitda_cr": 22.77,
+     "net_worth_cr": 93.48,
+     "total_debt_cr": 28.54
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 135.02,
+     "revenue_cr": 328.94,
+     "pat_cr": 51.92,
+     "ebitda_cr": 71.54,
+     "net_worth_cr": 24.53,
+     "total_debt_cr": 23.11
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 96.59,
+     "revenue_cr": 244.77,
+     "pat_cr": 26.19,
+     "ebitda_cr": 39.88,
+     "net_worth_cr": -27.38,
+     "total_debt_cr": 23.16
+    }
+   ],
+   "kpis": {
+    "ROE": "26.67%",
+    "ROCE": "17.77%",
+    "Debt/Equity": "0.26",
+    "RoNW": "16.84%",
+    "PAT Margin": "12.98%",
+    "EBITDA Margin": "19.37%",
+    "NAV": "70.44",
+    "P/B (x)": "18.67"
+   },
+   "objects": [
+    "Funding of incremental working capital requirements of the Company",
+    "Pre-payment or re-payment, in full or in part, of all or a portion of certain outstanding borrowings availed by our Company",
+    "General corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Carlsberg India",
+   "status_on_snapshot": "open",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "listing_date": null,
+   "price_band": "\u20b9404 to \u20b9425",
+   "lot_size": "35 Shares",
+   "issue_size_cr": 3672.8,
+   "sale_type": "OFS only",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Kotak Mahindra Capital Co.Ltd.",
+   "promoters": "Carlsberg A/S and South Asian Breweries Pte.Ltd..",
+   "incorporated": "2006-05-03",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Sep 2026",
+     "fy": null,
+     "total_assets_cr": 3603.64,
+     "revenue_cr": 5543.38,
+     "pat_cr": 306.39,
+     "ebitda_cr": 457.66,
+     "net_worth_cr": 2458.7,
+     "total_debt_cr": null
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 3350.55,
+     "revenue_cr": 8814.96,
+     "pat_cr": 534.51,
+     "ebitda_cr": 813.25,
+     "net_worth_cr": 2149.31,
+     "total_debt_cr": 0.96
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 3232.49,
+     "revenue_cr": 9018.15,
+     "pat_cr": 437.94,
+     "ebitda_cr": 682.55,
+     "net_worth_cr": 2261.4,
+     "total_debt_cr": 33.37
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 2642.01,
+     "revenue_cr": 8022.54,
+     "pat_cr": 321.03,
+     "ebitda_cr": 501.89,
+     "net_worth_cr": 1823.45,
+     "total_debt_cr": 24.51
+    }
+   ],
+   "kpis": {
+    "ROE": "23.76%",
+    "ROCE": "61.70%",
+    "Debt/Equity": "0.01",
+    "RoNW": "24.87%",
+    "PAT Margin": "13.73%",
+    "EBITDA Margin": "20.90%",
+    "NAV": "37.31",
+    "P/B (x)": "11.39"
+   },
+   "objects": [],
+   "source_url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Harit Industries",
+   "status_on_snapshot": "open",
+   "board": "NSE SME",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "listing_date": null,
+   "price_band": "\u20b9114 to \u20b9120",
+   "lot_size": "1,200 Shares",
+   "issue_size_cr": 70.0,
+   "sale_type": "Fresh capital only",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Indorient Financial Services Ltd.",
+   "promoters": "Pankaj Chandrakant Mishra, Devyani Pankaj Mishra and Chandrakant Ramswaroop Mishra.",
+   "incorporated": "2019-11-01",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "31 Aug 2026",
+     "fy": null,
+     "total_assets_cr": 164.09,
+     "revenue_cr": 65.79,
+     "pat_cr": 6.71,
+     "ebitda_cr": 11.41,
+     "net_worth_cr": 70.38,
+     "total_debt_cr": 82.78
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 157.58,
+     "revenue_cr": 140.8,
+     "pat_cr": 14.1,
+     "ebitda_cr": 24.57,
+     "net_worth_cr": 63.68,
+     "total_debt_cr": 79.71
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 102.63,
+     "revenue_cr": 130.08,
+     "pat_cr": 12.17,
+     "ebitda_cr": 22.05,
+     "net_worth_cr": 39.18,
+     "total_debt_cr": 57.48
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 98.11,
+     "revenue_cr": 119.09,
+     "pat_cr": 7.35,
+     "ebitda_cr": 15.48,
+     "net_worth_cr": 27.0,
+     "total_debt_cr": 65.66
+    }
+   ],
+   "kpis": {
+    "ROE": "27.42%",
+    "ROCE": "16.73%",
+    "Debt/Equity": "1.25",
+    "RoNW": "27.42%",
+    "PAT Margin": "10.06%",
+    "EBITDA Margin": "17.54%",
+    "NAV": "42.93",
+    "P/B (x)": "2.80"
+   },
+   "objects": [
+    "Repayment / pre-payment, in full or in part, of certain outstanding loans availed by the Company",
+    "General Corporate Purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+   "platform_checked": "NSE Emerge",
+   "sme_eligibility": "2 - Potentially eligible, further verification required [open: NSE-FCFE: Unknown, SEBI-PUC: Unknown]"
+  },
+  {
+   "company": "Hotel Polo Towers",
+   "status_on_snapshot": "open",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "listing_date": null,
+   "price_band": "\u20b9255 to \u20b9268",
+   "lot_size": "55 Shares",
+   "issue_size_cr": 418.0,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Equirus Capital Ltd.",
+   "promoters": "Kishan Tibrewalla, Prem Tibrewalla, Deval Tibrewalla and Kishan Tibrewalla (HUF).",
+   "incorporated": "1986-01-01",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 329.49,
+     "revenue_cr": 40.39,
+     "pat_cr": 9.58,
+     "ebitda_cr": 21.22,
+     "net_worth_cr": null,
+     "total_debt_cr": 72.57
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 307.23,
+     "revenue_cr": 137.14,
+     "pat_cr": 21.67,
+     "ebitda_cr": 57.75,
+     "net_worth_cr": 130.51,
+     "total_debt_cr": 71.15
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 269.38,
+     "revenue_cr": 123.62,
+     "pat_cr": 22.09,
+     "ebitda_cr": 55.14,
+     "net_worth_cr": 112.14,
+     "total_debt_cr": 48.33
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 250.47,
+     "revenue_cr": 96.77,
+     "pat_cr": 12.0,
+     "ebitda_cr": 35.8,
+     "net_worth_cr": 101.77,
+     "total_debt_cr": 56.77
+    }
+   ],
+   "kpis": {
+    "ROCE": "6.05%",
+    "Debt/Equity": "0.55",
+    "RoNW": "16.61%",
+    "PAT Margin": "15.80%",
+    "EBITDA Margin": "42.11%",
+    "NAV": "22.55",
+    "P/B (x)": "11.88"
+   },
+   "objects": [
+    "Part-financing for the cost of establishment, expansion and upgradation of the existing properties: Lake Side Resort Project and Dimapur Project together with Lake Side Resort Project referred as Projects",
+    "Financing the capital expenditure requirements of the Company",
+    "Investment in the Subsidiaries for capital expenditure requirements",
+    "Pre-payment/ re-payment, in part or full, of certain outstanding borrowings availed by the Company",
+    "Investment in the Subsidiary, HPT Orchid Resort, for repayment/prepayment, in part or full, of certain outstanding borrowings availed by the HPT Orchid Resort",
+    "Funding inorganic growth through unidentified acquisitions and general corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Ujin Pharma",
+   "status_on_snapshot": "open",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "listing_date": null,
+   "price_band": "\u20b9145 to \u20b9153",
+   "lot_size": "90 Shares",
+   "issue_size_cr": 293.02,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "SMC Capitals Ltd.",
+   "promoters": "Jinesh Rasiklal Sheth, Umang Ketan Mehta and Neha Umang Mehta.",
+   "incorporated": null,
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 1025.96,
+     "revenue_cr": 1188.11,
+     "pat_cr": 27.11,
+     "ebitda_cr": 39.18,
+     "net_worth_cr": 204.55,
+     "total_debt_cr": 299.36
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 853.41,
+     "revenue_cr": 2211.26,
+     "pat_cr": 45.16,
+     "ebitda_cr": 72.92,
+     "net_worth_cr": 177.46,
+     "total_debt_cr": 288.78
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 616.29,
+     "revenue_cr": 1636.06,
+     "pat_cr": 14.29,
+     "ebitda_cr": 35.45,
+     "net_worth_cr": 132.29,
+     "total_debt_cr": 207.68
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 483.5,
+     "revenue_cr": 1497.33,
+     "pat_cr": 16.01,
+     "ebitda_cr": 29.62,
+     "net_worth_cr": 108.58,
+     "total_debt_cr": 147.22
+    }
+   ],
+   "kpis": {
+    "ROE": "30.28%",
+    "ROCE": "19.05%",
+    "Debt/Equity": "1.63",
+    "RoNW": "29.16%",
+    "PAT Margin": "2.04%",
+    "EBITDA Margin": "3.32%",
+    "NAV": "27.42",
+    "P/B (x)": "5.58"
+   },
+   "objects": [
+    "Investment in Altra Agro-Chem Private Limited, Associate Company, by way of subscription to equity shares for making it Subsidiary",
+    "Investment in Altra Pharma-Chem Private Limited, Associate Company, by way of subscription to equity shares for making it Subsidiary",
+    "Repayment or pre-payment, in in part or full of certain borrowings availed by the Company from financial institutions",
+    "General Corporate Purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Anjali Labtech",
+   "status_on_snapshot": "open",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-18",
+   "close_date": "2026-12-22",
+   "listing_date": null,
+   "price_band": "\u20b9512 to \u20b9539",
+   "lot_size": "27 Shares",
+   "issue_size_cr": 1100.0,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "IIFL Capital Services Ltd.",
+   "promoters": "Rajnikant M Radadiya and Sandipbhai Madhubhai Radadiya.",
+   "incorporated": null,
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 1055.95,
+     "revenue_cr": 245.62,
+     "pat_cr": 77.58,
+     "ebitda_cr": 101.79,
+     "net_worth_cr": 596.5,
+     "total_debt_cr": 146.15
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 980.31,
+     "revenue_cr": 624.39,
+     "pat_cr": 200.92,
+     "ebitda_cr": 264.22,
+     "net_worth_cr": 518.96,
+     "total_debt_cr": 137.83
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 580.04,
+     "revenue_cr": 478.48,
+     "pat_cr": 146.79,
+     "ebitda_cr": 184.64,
+     "net_worth_cr": 318.56,
+     "total_debt_cr": 111.94
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 316.45,
+     "revenue_cr": 227.86,
+     "pat_cr": 90.06,
+     "ebitda_cr": 109.87,
+     "net_worth_cr": 172.33,
+     "total_debt_cr": 18.95
+    }
+   ],
+   "kpis": {
+    "ROE": "47.99%",
+    "ROCE": "46.23%",
+    "Debt/Equity": "0.27",
+    "RoNW": "48.01%",
+    "PAT Margin": "32.18%",
+    "EBITDA Margin": "42.93%",
+    "NAV": "34.60",
+    "P/B (x)": "15.58"
+   },
+   "objects": [
+    "Funding capital expenditure for the manufacturing and captive installation of MPCVD Machines to facilitate in-house growing of Rough LGDs",
+    "Funding capital expenditure for construction and development of Anjali Corporate House at Moje Kosmada, Surat, Gujarat",
+    "Prepayment or re-payment of a portion of certain outstanding borrowings availed by the Company",
+    "General corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Apar Advertisers",
+   "status_on_snapshot": "open",
+   "board": "BSE SME",
+   "open_date": "2026-12-18",
+   "close_date": "2026-12-22",
+   "listing_date": null,
+   "price_band": "\u20b971 to \u20b975",
+   "lot_size": "1,600 Shares",
+   "issue_size_cr": 18.8,
+   "sale_type": "Fresh capital only",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Pune E Stock Broking Ltd.",
+   "promoters": "Vinod Basant Pandey, Amit Chandrakant Sheth and Tejen Bharat Botadra.",
+   "incorporated": "2020-05-11",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 38.15,
+     "revenue_cr": 17.29,
+     "pat_cr": 2.32,
+     "ebitda_cr": 3.2,
+     "net_worth_cr": 18.69,
+     "total_debt_cr": 1.06
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 32.27,
+     "revenue_cr": 61.56,
+     "pat_cr": 7.04,
+     "ebitda_cr": 9.98,
+     "net_worth_cr": 16.42,
+     "total_debt_cr": 0.31
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 23.77,
+     "revenue_cr": 52.66,
+     "pat_cr": 3.67,
+     "ebitda_cr": 5.58,
+     "net_worth_cr": 9.32,
+     "total_debt_cr": 1.4
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 20.8,
+     "revenue_cr": 42.66,
+     "pat_cr": 2.77,
+     "ebitda_cr": 4.31,
+     "net_worth_cr": 5.65,
+     "total_debt_cr": 2.22
+    }
+   ],
+   "kpis": {
+    "ROE": "55.16%",
+    "ROCE": "55.18%",
+    "Debt/Equity": "0.02",
+    "RoNW": "43.03%",
+    "PAT Margin": "11.50%",
+    "EBITDA Margin": "16.30%",
+    "NAV": "23.35",
+    "P/B (x)": "3.21"
+   },
+   "objects": [
+    "Capital expenditure towards the conversion of existing billboards into digital billboards",
+    "Funding inorganic growth through unidentified acquisitions and General corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+   "platform_checked": "BSE SME",
+   "sme_eligibility": "2 - Potentially eligible, further verification required [open: BSE-NTA: Unknown, SEBI-PUC: Unknown]"
+  },
+  {
+   "company": "Ecofuel Systems India",
+   "status_on_snapshot": "upcoming",
+   "board": "NSE SME",
+   "open_date": "2026-12-21",
+   "close_date": "2026-12-23",
+   "listing_date": null,
+   "price_band": "\u20b9102 to \u20b9108",
+   "lot_size": "1,200 Shares",
+   "issue_size_cr": 64.83,
+   "sale_type": "Fresh capital only",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Arihant Capital Markets Ltd.",
+   "promoters": "Virendra Maneklal Vora, Nemin Virendra Vora and Vibha Virendra Vora.",
+   "incorporated": null,
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Sep 2026",
+     "fy": null,
+     "total_assets_cr": 124.58,
+     "revenue_cr": 74.9,
+     "pat_cr": 7.54,
+     "ebitda_cr": 11.52,
+     "net_worth_cr": 91.08,
+     "total_debt_cr": 13.17
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 127.41,
+     "revenue_cr": 95.81,
+     "pat_cr": 12.36,
+     "ebitda_cr": 18.74,
+     "net_worth_cr": 83.49,
+     "total_debt_cr": 27.53
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 90.79,
+     "revenue_cr": 81.58,
+     "pat_cr": 12.26,
+     "ebitda_cr": 17.72,
+     "net_worth_cr": 71.07,
+     "total_debt_cr": 11.76
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 91.17,
+     "revenue_cr": 76.3,
+     "pat_cr": 7.36,
+     "ebitda_cr": 11.75,
+     "net_worth_cr": 58.81,
+     "total_debt_cr": 18.99
+    }
+   ],
+   "kpis": {
+    "ROE": "8.28%",
+    "ROCE": "10.64%",
+    "Debt/Equity": "14.99",
+    "RoNW": "8.28%",
+    "PAT Margin": "10.13%",
+    "EBITDA Margin": "15.48%",
+    "NAV": "57.85",
+    "P/B (x)": "1.87"
+   },
+   "objects": [
+    "Funding capital expenditure requirements by investment in Purchase of Vehicles, Modification, Development & Approval Cos",
+    "Funding the working capital requirements of the Company",
+    "General corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+   "platform_checked": "NSE Emerge",
+   "sme_eligibility": "2 - Potentially eligible, further verification required [open: NSE-TR: Unknown, NSE-FCFE: Unknown, SEBI-PUC: Unknown]"
+  },
+  {
+   "company": "Neptune Holidays",
+   "status_on_snapshot": "upcoming",
+   "board": "BSE SME",
+   "open_date": "2026-12-21",
+   "close_date": "2026-12-23",
+   "listing_date": null,
+   "price_band": "\u20b968 to \u20b972",
+   "lot_size": "1,600 Shares",
+   "issue_size_cr": 33.18,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Smart Horizon Capital Advisors Pvt.Ltd.",
+   "promoters": "Dinesh Kumar Bhatter, Chandra Prakash Bhatter, Santoshi Bhatter, Novelty Merchants Pvt.Ltd., Neptune Leisure & Holidays Pvt.Ltd., Neptune Aviations Pvt.Ltd. and Chandresh Investment Consultants LLP.",
+   "incorporated": null,
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 96.73,
+     "revenue_cr": 57.88,
+     "pat_cr": 4.87,
+     "ebitda_cr": 7.06,
+     "net_worth_cr": 33.83,
+     "total_debt_cr": 37.32
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 68.09,
+     "revenue_cr": 121.21,
+     "pat_cr": 1.01,
+     "ebitda_cr": 4.75,
+     "net_worth_cr": 28.96,
+     "total_debt_cr": 20.52
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 68.62,
+     "revenue_cr": 129.7,
+     "pat_cr": 6.87,
+     "ebitda_cr": 11.39,
+     "net_worth_cr": 26.98,
+     "total_debt_cr": 19.48
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 63.76,
+     "revenue_cr": 110.36,
+     "pat_cr": 8.88,
+     "ebitda_cr": 12.74,
+     "net_worth_cr": 20.84,
+     "total_debt_cr": 18.84
+    }
+   ],
+   "kpis": {
+    "ROE": "15.52%",
+    "ROCE": "9.69%",
+    "Debt/Equity": "1.10",
+    "RoNW": "14.40%",
+    "PAT Margin": "8.83%",
+    "EBITDA Margin": "12.80%",
+    "NAV": "26.05",
+    "P/B (x)": "2.76"
+   },
+   "objects": [
+    "Repayment/prepayment of all or certain of the borrowings availed of by the Company",
+    "Investment in the wholly-owned Subsidiary, Neptune Tours & Travels Private Limited, in the form of debt or equity for repayment/prepayment, as applicable in part or full, of certain outstanding borrowings availed by Neptune Tours & Travels Private Limited",
+    "General Corporate Purpose"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+   "platform_checked": "BSE SME",
+   "sme_eligibility": "2 - Potentially eligible, further verification required [open: BSE-TR: Unknown, BSE-NTA: Unknown, SEBI-PUC: Unknown]"
+  },
+  {
+   "company": "Krishna Buildspace",
+   "status_on_snapshot": "upcoming",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-22",
+   "close_date": "2026-12-24",
+   "listing_date": null,
+   "price_band": "\u20b9129 to \u20b9136",
+   "lot_size": "110 Shares",
+   "issue_size_cr": 134.64,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Mefcom Capital Markets Ltd.",
+   "promoters": "Sandip Mohanbhai Sorathia, Harsukubhai Oghadbhai Bhanderi, Pankajbhai Haribhai Bhanderi, Pravinbhai Chandabhai Sorathia, Mohanbhai Chanabhai Sorathiya and Jayantibhai Chanabhai Sorathia.",
+   "incorporated": "2013-08-26",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Sep 2026",
+     "fy": null,
+     "total_assets_cr": 247.55,
+     "revenue_cr": 159.07,
+     "pat_cr": 14.0,
+     "ebitda_cr": 25.27,
+     "net_worth_cr": 95.4,
+     "total_debt_cr": 89.33
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 227.49,
+     "revenue_cr": 256.9,
+     "pat_cr": 25.08,
+     "ebitda_cr": 42.51,
+     "net_worth_cr": 81.62,
+     "total_debt_cr": 77.4
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 149.04,
+     "revenue_cr": 184.53,
+     "pat_cr": 15.1,
+     "ebitda_cr": 28.41,
+     "net_worth_cr": 46.07,
+     "total_debt_cr": 59.46
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 125.59,
+     "revenue_cr": 172.76,
+     "pat_cr": 11.3,
+     "ebitda_cr": 22.52,
+     "net_worth_cr": 29.8,
+     "total_debt_cr": 52.17
+    }
+   ],
+   "kpis": {
+    "ROE": "39.28%",
+    "ROCE": "31.26%",
+    "Debt/Equity": "0.95",
+    "RoNW": "30.73%",
+    "PAT Margin": "9.76%",
+    "EBITDA Margin": "16.55%",
+    "NAV": "27.65",
+    "P/B (x)": "4.92"
+   },
+   "objects": [
+    "Funding working capital requirements of the Company",
+    "Funding capital expenditure requirements towards purchase of equipment/machineries, and",
+    "General Corporate Purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Maharaja Polyfab",
+   "status_on_snapshot": "upcoming",
+   "board": "BSE SME",
+   "open_date": "2026-12-22",
+   "close_date": "2026-12-24",
+   "listing_date": null,
+   "price_band": "Fixed \u20b984 per share",
+   "lot_size": "1,600 Shares",
+   "issue_size_cr": 47.47,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Fixed Price",
+   "lead_manager": "Smart Horizon Capital Advisors Pvt.Ltd.",
+   "promoters": "Rohit Sharma, Ganesh Sharma, Deepak Sharma and Puran Mal Sharma.",
+   "incorporated": "2021-01-20",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Sep 2026",
+     "fy": null,
+     "total_assets_cr": 77.15,
+     "revenue_cr": 33.02,
+     "pat_cr": 6.64,
+     "ebitda_cr": 11.85,
+     "net_worth_cr": 27.7,
+     "total_debt_cr": 37.28
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 62.37,
+     "revenue_cr": 56.36,
+     "pat_cr": 10.66,
+     "ebitda_cr": 20.09,
+     "net_worth_cr": 21.06,
+     "total_debt_cr": 33.22
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 42.66,
+     "revenue_cr": 23.56,
+     "pat_cr": 2.87,
+     "ebitda_cr": 9.07,
+     "net_worth_cr": 8.9,
+     "total_debt_cr": 27.29
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 22.78,
+     "revenue_cr": 18.6,
+     "pat_cr": 0.82,
+     "ebitda_cr": 4.71,
+     "net_worth_cr": 3.53,
+     "total_debt_cr": 15.27
+    }
+   ],
+   "kpis": {
+    "ROE": "71.15%",
+    "ROCE": "31.52%",
+    "Debt/Equity": "1.58",
+    "RoNW": "50.62%",
+    "PAT Margin": "18.98%",
+    "EBITDA Margin": "35.76%",
+    "NAV": "14.73",
+    "P/B (x)": "5.70"
+   },
+   "objects": [
+    "Funding of capital expenditure requirements of the company towards purchase of Plant and Machinery",
+    "Full or part repayment and/or prepayment of certain outstanding secured borrowings availed by the Company",
+    "General Corporate Purpose",
+    "Issue Expenses"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
+   "platform_checked": "BSE SME",
+   "sme_eligibility": "2 - Potentially eligible, further verification required [open: BSE-NTA: Unknown, SEBI-PUC: Unknown]"
+  },
+  {
+   "company": "Sagar Defence Engineering",
+   "status_on_snapshot": "upcoming",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-22",
+   "close_date": "2026-12-24",
+   "listing_date": null,
+   "price_band": "\u20b993 to \u20b998",
+   "lot_size": "153 Shares",
+   "issue_size_cr": 3409.29,
+   "sale_type": "Fresh capital cum OFS",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "JM Financial Ltd.",
+   "promoters": "Nikunj Parashar, Mridul Babbar, Lakshay Dang, Saurabh Avinash Patil, Ankit Kumar, Amit Singla and Manoj Kanhaiyalal Agrawal.",
+   "incorporated": "2015-05-16",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Sep 2026",
+     "fy": null,
+     "total_assets_cr": 1000.89,
+     "revenue_cr": 231.26,
+     "pat_cr": 101.61,
+     "ebitda_cr": 133.99,
+     "net_worth_cr": 651.8,
+     "total_debt_cr": 170.46
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 619.56,
+     "revenue_cr": 264.95,
+     "pat_cr": 87.9,
+     "ebitda_cr": 120.93,
+     "net_worth_cr": 451.44,
+     "total_debt_cr": 54.62
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 351.6,
+     "revenue_cr": 119.01,
+     "pat_cr": 30.86,
+     "ebitda_cr": 49.55,
+     "net_worth_cr": 267.98,
+     "total_debt_cr": 28.43
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 76.23,
+     "revenue_cr": 40.09,
+     "pat_cr": -6.26,
+     "ebitda_cr": 5.29,
+     "net_worth_cr": -1.44,
+     "total_debt_cr": 72.21
+    }
+   ],
+   "kpis": {
+    "ROE": "24.44%",
+    "ROCE": "24.31%",
+    "Debt/Equity": "0.18",
+    "RoNW": "19.47%",
+    "PAT Margin": "34.53%",
+    "EBITDA Margin": "47.50%",
+    "NAV": "3.14",
+    "P/B (x)": "31.21"
+   },
+   "objects": [
+    "Funding of capital expenditure to be incurred for setting up of the Manufacturing and Technology Campus at Juvvaladinne Fishing Harbor, in Bogole Mandal, SPSR, Nellore District, in Andhra Pradesh",
+    "Funding purchase of new machinery for the facilities in Chakan, Pune, Maharashtra",
+    "Investment in research and development",
+    "Inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Supreet Chemicals",
+   "status_on_snapshot": "upcoming",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-22",
+   "close_date": "2026-12-24",
+   "listing_date": null,
+   "price_band": "\u20b9134 to \u20b9142",
+   "lot_size": "105 Shares",
+   "issue_size_cr": 400.0,
+   "sale_type": "Fresh capital only",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "IIFL Capital Services Ltd.",
+   "promoters": "Harjindersingh Jaswant Singh Sarna, Narendrakaur H.Sarna and Manjeetsingh Gurbirsingh Sarna.",
+   "incorporated": "1992-07-07",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 556.68,
+     "revenue_cr": 106.76,
+     "pat_cr": 25.25,
+     "ebitda_cr": 25.97,
+     "net_worth_cr": 319.35,
+     "total_debt_cr": 144.84
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 573.34,
+     "revenue_cr": 416.3,
+     "pat_cr": 58.22,
+     "ebitda_cr": 92.08,
+     "net_worth_cr": 294.19,
+     "total_debt_cr": 193.35
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 519.15,
+     "revenue_cr": 369.15,
+     "pat_cr": 51.92,
+     "ebitda_cr": 78.42,
+     "net_worth_cr": 237.21,
+     "total_debt_cr": 200.7
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 338.76,
+     "revenue_cr": 243.27,
+     "pat_cr": 25.59,
+     "ebitda_cr": 40.33,
+     "net_worth_cr": 186.48,
+     "total_debt_cr": 80.89
+    }
+   ],
+   "kpis": {
+    "ROE": "21.91%",
+    "ROCE": "19.63%",
+    "Debt/Equity": "0.66",
+    "RoNW": "21.91%",
+    "PAT Margin": "13.99%",
+    "EBITDA Margin": "22.61%",
+    "NAV": "46.31",
+    "P/B (x)": "3.07"
+   },
+   "objects": [
+    "Financing the capital expenditure requirements of Company towards Manufacturing Facility 4 (Proposed Greenfield Project)",
+    "Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by Company",
+    "General Corporate Purposes"
+   ],
+   "source_url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  },
+  {
+   "company": "Transline Technologies",
+   "status_on_snapshot": "upcoming",
+   "board": "BSE, NSE",
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-30",
+   "listing_date": null,
+   "price_band": "To be declared",
+   "lot_size": null,
+   "issue_size_cr": null,
+   "sale_type": "OFS only",
+   "issue_type": "Bookbuilding",
+   "lead_manager": "Motilal Oswal Investment Advisors Ltd.",
+   "promoters": "Arun Gupta, Amita Gupta, Drishti Gupta and RKG Enterprises Pvt.Ltd..",
+   "incorporated": "2001-02-02",
+   "market_cap_post_cr": null,
+   "financials": [
+    {
+     "period": "30 Jun 2026",
+     "fy": null,
+     "total_assets_cr": 435.45,
+     "revenue_cr": 47.3,
+     "pat_cr": -2.27,
+     "ebitda_cr": 2.34,
+     "net_worth_cr": 246.84,
+     "total_debt_cr": 113.72
+    },
+    {
+     "period": "31 Mar 2026",
+     "fy": 2026,
+     "total_assets_cr": 548.11,
+     "revenue_cr": 489.8,
+     "pat_cr": 70.28,
+     "ebitda_cr": 109.23,
+     "net_worth_cr": 249.09,
+     "total_debt_cr": 110.71
+    },
+    {
+     "period": "31 Mar 2025",
+     "fy": 2025,
+     "total_assets_cr": 397.47,
+     "revenue_cr": 371.91,
+     "pat_cr": 48.33,
+     "ebitda_cr": 79.37,
+     "net_worth_cr": 178.56,
+     "total_debt_cr": 86.08
+    },
+    {
+     "period": "31 Mar 2024",
+     "fy": 2024,
+     "total_assets_cr": 219.5,
+     "revenue_cr": 226.34,
+     "pat_cr": 35.47,
+     "ebitda_cr": 52.27,
+     "net_worth_cr": 83.7,
+     "total_debt_cr": 41.43
+    }
+   ],
+   "kpis": {
+    "ROE": "32.87%",
+    "ROCE": "46.99%",
+    "Debt/Equity": "0.44",
+    "RoNW": "32.87%",
+    "PAT Margin": "14.35%",
+    "EBITDA Margin": "22.36%",
+    "NAV": "27.78"
+   },
+   "objects": [],
+   "source_url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+   "platform_checked": null,
+   "sme_eligibility": null
+  }
+ ]
+}

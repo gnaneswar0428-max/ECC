@@ -1,0 +1,86 @@
+{
+ "snapshot_date": "2026-12-18",
+ "source": "chittorgarh.com public IPO pages (plain HTTP GET)",
+ "list_page": "https://www.chittorgarh.com/report/ipo-in-india-list-main-board-sme/82/",
+ "upcoming": [
+  [
+   "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+   "Transline Technologies IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+   "Neptune Holidays IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+   "Ecofuel Systems India IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+   "Supreet Chemicals IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
+   "Krishna Buildspace IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+   "Sagar Defence Engineering IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
+   "Maharaja Polyfab IPO"
+  ]
+ ],
+ "open": [
+  [
+   "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+   "Sillverton Industries IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+   "Appl Containers IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+   "Hotel Polo Towers IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+   "Anjali Labtech IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+   "Harit Industries IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
+   "Ujin Pharma IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
+   "Carlsberg India IPO"
+  ],
+  [
+   "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+   "Apar Advertisers IPO"
+  ]
+ ],
+ "files": {
+  "transline-technologies-ipo_2575.html.gz": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+  "neptune-holidays-ipo_2044.html.gz": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+  "ecofuel-systems-india-ipo_2060.html.gz": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+  "supreet-chemicals-ipo_2598.html.gz": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+  "krishna-buildspace-ipo_2839.html.gz": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
+  "sagar-defence-engineering-ipo_3233.html.gz": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+  "maharaja-polyfab-ipo_3263.html.gz": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
+  "sillverton-industries-ipo_2499.html.gz": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+  "appl-containers-ipo_2643.html.gz": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+  "hotel-polo-towers-ipo_2649.html.gz": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+  "anjali-labtech-ipo_2786.html.gz": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+  "harit-industries-ipo_2960.html.gz": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+  "ujin-pharma-ipo_3154.html.gz": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
+  "carlsberg-india-ipo_3190.html.gz": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
+  "apar-advertisers-ipo_3196.html.gz": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/"
+ }
+}
